@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+testbed/**/__pycache__/
+# Node
+node_modules/
+dist/
+*.log
+# Editor / OS
+.DS_Store
+*.swp
