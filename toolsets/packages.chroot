@@ -1,0 +1,58 @@
+# Kali Zen Suite — Base Toolset
+# Core Kali tools + BDE security overlay
+
+# Kali core
+kali-linux-default
+kali-linux-all
+kali-tools-top10
+
+# Wireless
+aircrack-ng
+reaver
+wifite2
+kismet
+gpsd
+
+# Web
+burpsuite
+dirb
+dirbuster
+gobuster
+ffuf
+nuclei
+sqlmap
+wpscan
+whatweb
+
+# Exploitation
+metasploit-framework
+exploitdb
+searchsploit
+hydra
+medusa
+john
+hashcat
+
+# Forensics
+autopsy
+binwalk
+foremost
+sleuthkit
+volatility3
+rekall
+
+# Reverse engineering
+ghidra
+radare2
+cutter
+x64dbg
+
+# Hardware
+hackrf
+rtl-sdr
+gqrx
+sdrangel
+
+# BDE security overlay
+bde-security-biometrics
+lin-antimalware
