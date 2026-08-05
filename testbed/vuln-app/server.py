@@ -1,8 +1,19 @@
-from flask import Flask, request
+from flask import Flask, request, make_response
 import os, sqlite3, subprocess
 
 app = Flask(__name__)
 DB = "/tmp/test.db"
+
+# Security headers for all responses
+@app.after_request
+def security_headers(response):
+    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none';"
+    response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    response.headers["Permissions-Policy"] = "geolocation=(), microphone=(), camera=()"
+    return response
 
 def init_db():
     con = sqlite3.connect(DB)
