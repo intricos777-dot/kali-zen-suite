@@ -1,5 +1,8 @@
 #!/bin/bash
 # Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
 set -euo pipefail
 REPORT_DIR="${1:-$HOME/Projects/kali-zen-suite/testbed/reports}"
 mkdir -p "$REPORT_DIR"
